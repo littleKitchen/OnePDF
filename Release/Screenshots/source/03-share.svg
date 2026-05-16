@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2868" viewBox="0 0 1320 2868">
+  <rect width="1320" height="2868" fill="#0B1220"/>
+  <text x="120" y="250" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" fill="#F8FBFF">Share one PDF</text>
+  <text x="120" y="340" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#B8CADF">Export through the iOS share sheet with no account.</text>
+  <rect x="150" y="520" width="1020" height="2120" rx="86" fill="#F8FBFF"/>
+  <rect x="195" y="650" width="930" height="1860" rx="40" fill="#F2F5F9"/>
+  <text x="660" y="740" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#111827">OnePDF</text>
+  <text x="270" y="880" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#111827">PDF ready</text>
+  <text x="270" y="940" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#6B7280">Ready to share</text>
+  <rect x="270" y="1010" width="780" height="92" rx="28" fill="#007AFF"/>
+  <text x="660" y="1070" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">Share PDF</text>
+  <rect x="240" y="1530" width="840" height="650" rx="52" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="3"/>
+  <rect x="570" y="1580" width="180" height="10" rx="5" fill="#D1D5DB"/>
+  <text x="660" y="1665" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#111827">OnePDF.pdf</text>
+  <g>
+    <rect x="310" y="1750" width="130" height="130" rx="32" fill="#E5F3FF"/>
+    <text x="375" y="1832" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#007AFF">M</text>
+    <text x="375" y="1925" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#374151">Mail</text>
+  </g>
+  <g>
+    <rect x="515" y="1750" width="130" height="130" rx="32" fill="#E8F8EE"/>
+    <text x="580" y="1832" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#28A745">F</text>
+    <text x="580" y="1925" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#374151">Files</text>
+  </g>
+  <g>
+    <rect x="720" y="1750" width="130" height="130" rx="32" fill="#EEF2FF"/>
+    <text x="785" y="1832" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#5856D6">S</text>
+    <text x="785" y="1925" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#374151">Save</text>
+  </g>
+  <rect x="310" y="2020" width="700" height="72" rx="22" fill="#F3F4F6"/>
+  <text x="660" y="2068" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#111827">Choose where your PDF goes</text>
+</svg>
+

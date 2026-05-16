@@ -1,0 +1,5 @@
+.DS_Store
+Release/Build/
+*.xcarchive
+DerivedData/
+

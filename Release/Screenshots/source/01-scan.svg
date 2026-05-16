@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2868" viewBox="0 0 1320 2868">
+  <rect width="1320" height="2868" fill="#0B1220"/>
+  <text x="120" y="250" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" fill="#F8FBFF">Scan paper fast</text>
+  <text x="120" y="340" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#B8CADF">Open OnePDF and start with the iOS document scanner.</text>
+  <rect x="150" y="520" width="1020" height="2120" rx="86" fill="#F8FBFF"/>
+  <rect x="195" y="650" width="930" height="1860" rx="40" fill="#F2F5F9"/>
+  <text x="660" y="740" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#111827">OnePDF</text>
+  <rect x="300" y="940" width="720" height="1060" rx="28" fill="#FFFFFF" stroke="#CDD5DF" stroke-width="4"/>
+  <polygon points="840,940 1020,1120 840,1120" fill="#B8CADF"/>
+  <rect x="360" y="1240" width="600" height="52" rx="26" fill="#5F7895"/>
+  <rect x="360" y="1400" width="520" height="52" rx="26" fill="#5F7895"/>
+  <rect x="285" y="855" width="210" height="56" rx="28" fill="#31D6B4"/>
+  <rect x="285" y="855" width="56" height="210" rx="28" fill="#31D6B4"/>
+  <rect x="825" y="855" width="210" height="56" rx="28" fill="#31D6B4"/>
+  <rect x="979" y="855" width="56" height="210" rx="28" fill="#31D6B4"/>
+  <rect x="285" y="1930" width="210" height="56" rx="28" fill="#31D6B4"/>
+  <rect x="285" y="1776" width="56" height="210" rx="28" fill="#31D6B4"/>
+  <rect x="825" y="1930" width="210" height="56" rx="28" fill="#31D6B4"/>
+  <rect x="979" y="1776" width="56" height="210" rx="28" fill="#31D6B4"/>
+  <rect x="300" y="2190" width="720" height="88" rx="28" fill="#007AFF"/>
+  <text x="660" y="2248" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">Scan again</text>
+</svg>
+
