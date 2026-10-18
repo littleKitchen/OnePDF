@@ -20,6 +20,10 @@ struct ContentView: View {
     @State private var recovery: RecoveryState?
     @State private var pagePendingDeletion: ScannedPage?
 
+#if DEBUG
+    private let screenshotMode = ScreenshotMode.current
+#endif
+
     var body: some View {
         NavigationStack {
             content
@@ -64,6 +68,9 @@ struct ContentView: View {
             Text("This clears the current scan and returns to the empty state.")
         }
         .onAppear(perform: autoPresentScannerIfNeeded)
+#if DEBUG
+        .onAppear(perform: applyScreenshotModeIfNeeded)
+#endif
         .onChange(of: scenePhase) { _, newPhase in
             if newPhase == .active {
                 autoPresentScannerIfNeeded()
@@ -89,6 +96,9 @@ struct ContentView: View {
     }
 
     private func autoPresentScannerIfNeeded() {
+#if DEBUG
+        guard screenshotMode == nil else { return }
+#endif
         guard !hasAutoPresentedScanner, session.pages.isEmpty, recovery == nil else { return }
         hasAutoPresentedScanner = true
         beginScan()
@@ -198,7 +208,99 @@ struct ContentView: View {
         guard let url = URL(string: UIApplication.openSettingsURLString) else { return }
         UIApplication.shared.open(url)
     }
+
+#if DEBUG
+    private func applyScreenshotModeIfNeeded() {
+        guard let screenshotMode else { return }
+
+        switch screenshotMode {
+        case .empty:
+            session.reset()
+        case .review:
+            session.replacePages(with: ScreenshotFixture.pages())
+            composePDF()
+        case .share:
+            session.replacePages(with: ScreenshotFixture.pages())
+            composePDF()
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) {
+                isShowingShareSheet = true
+            }
+        }
+    }
+#endif
 }
+
+#if DEBUG
+private enum ScreenshotMode: String {
+    case empty
+    case review
+    case share
+
+    static var current: ScreenshotMode? {
+        guard let index = ProcessInfo.processInfo.arguments.firstIndex(of: "-OnePDFScreenshotMode") else {
+            return nil
+        }
+
+        let valueIndex = ProcessInfo.processInfo.arguments.index(after: index)
+        guard ProcessInfo.processInfo.arguments.indices.contains(valueIndex) else {
+            return nil
+        }
+
+        return ScreenshotMode(rawValue: ProcessInfo.processInfo.arguments[valueIndex])
+    }
+}
+
+private enum ScreenshotFixture {
+    static func pages() -> [UIImage] {
+        (0..<3).map { index in
+            image(page: index + 1)
+        }
+    }
+
+    private static func image(page: Int) -> UIImage {
+        let size = CGSize(width: 900, height: 1200)
+        let renderer = UIGraphicsImageRenderer(size: size)
+
+        return renderer.image { context in
+            UIColor.white.setFill()
+            context.fill(CGRect(origin: .zero, size: size))
+
+            UIColor.systemGray5.setFill()
+            UIBezierPath(roundedRect: CGRect(x: 72, y: 88, width: 756, height: 54), cornerRadius: 27).fill()
+
+            UIColor.systemGray3.setFill()
+            UIBezierPath(roundedRect: CGRect(x: 72, y: 216, width: 560, height: 32), cornerRadius: 16).fill()
+            UIBezierPath(roundedRect: CGRect(x: 72, y: 300, width: 690, height: 32), cornerRadius: 16).fill()
+            UIBezierPath(roundedRect: CGRect(x: 72, y: 384, width: 612, height: 32), cornerRadius: 16).fill()
+            UIBezierPath(roundedRect: CGRect(x: 72, y: 468, width: 720, height: 32), cornerRadius: 16).fill()
+
+            accentColor(page: page).withAlphaComponent(0.12).setFill()
+            UIBezierPath(roundedRect: CGRect(x: 72, y: 680, width: 756, height: 170), cornerRadius: 24).fill()
+
+            accentColor(page: page).setFill()
+            UIBezierPath(roundedRect: CGRect(x: 124, y: 752, width: 460, height: 28), cornerRadius: 14).fill()
+
+            let text = "Page \(page)"
+            let attributes: [NSAttributedString.Key: Any] = [
+                .font: UIFont.systemFont(ofSize: 64, weight: .semibold),
+                .foregroundColor: UIColor.label
+            ]
+            text.draw(at: CGPoint(x: 72, y: 1000), withAttributes: attributes)
+        }
+    }
+
+    private static func accentColor(page: Int) -> UIColor {
+        switch page {
+        case 1:
+            return .systemTeal
+        case 2:
+            return .systemBlue
+        default:
+            return .systemOrange
+        }
+    }
+}
+#endif
 
 private struct EmptyScanView: View {
     let scanAction: () -> Void

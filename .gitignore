@@ -3,3 +3,22 @@ Release/Build/
 *.xcarchive
 DerivedData/
 
+# Secrets, private data, and local tooling
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+*.log
+.gstack/
+
+# Xcode user state and signing exports
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.ipa
+*.p8
