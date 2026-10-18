@@ -38,12 +38,12 @@ pdf,scanner,scan,document,receipt,paper,share,export,onepdf
 
 ## Support
 
-- Support URL: publish `Release/Support.md` or point to your own support page.
+- Support URL: https://littlekitchen.github.io/onepdf-support/support/
 - Support email: cheyuxuanll@gmail.com
 
 ## Privacy
 
-- Privacy Policy URL: https://github.com/littleKitchen/OnePDF/blob/main/Release/PrivacyPolicy.md
+- Privacy Policy URL: https://littlekitchen.github.io/onepdf-support/privacy/
 - App Privacy: Data Not Collected.
 - Tracking: No.
 

@@ -20,8 +20,8 @@
 1. Create or select the OnePDF app record.
 2. Confirm the Bundle ID matches the Xcode project: `Yuxuan.OnePDF`.
 3. Upload an archive built with Xcode 26 or later.
-4. Use this public Privacy Policy URL in App Store Connect: `https://github.com/littleKitchen/OnePDF/blob/main/Release/PrivacyPolicy.md`.
-5. Publish `Release/Support.md` as a public support page or use your existing support URL.
+4. Use this public Privacy Policy URL in App Store Connect: `https://littlekitchen.github.io/onepdf-support/privacy/`.
+5. Use this public Support URL in App Store Connect: `https://littlekitchen.github.io/onepdf-support/support/`.
 6. Paste metadata from `Release/AppStoreMetadata.md`.
 7. Upload screenshots from `Release/Screenshots`.
 8. Answer App Privacy as Data Not Collected.
